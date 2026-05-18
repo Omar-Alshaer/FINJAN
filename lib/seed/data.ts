@@ -60,7 +60,7 @@ export const products: CatalogProduct[] = [
   {
     id: "bean-sidamo", name: "Sidamo Garden Roast", slug: "sidamo-garden-roast", kind: "coffee", category: "beans",
     description: "Soft florals, peach, and honey texture for a fragrant cup with elegant clarity.",
-    price: 440, image: "https://images.unsplash.com/photo-1521302080395-7f35f21d067d?auto=format&fit=crop&w=1200&q=80", popularity: 76, newest: false,
+    price: 440, image: "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=1200&q=80", popularity: 76, newest: false,
     inventory: { stock: 26, available: true, lowStockThreshold: 8 }, tags: ["floral"], createdAt: now,
     origin: "Sidamo", roastLevel: "Light", grindTypes, flavorProfiles: ["Floral", "Caramel"]
   },

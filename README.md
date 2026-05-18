@@ -432,6 +432,106 @@ npm run start
 
 ---
 
+## Deploy To Vercel
+
+Finjan is ready for Vercel deployment as a standard Next.js project. Vercel should auto-detect the framework from `package.json`.
+
+### 1. Push The Project To GitHub
+
+The project repository is:
+
+```text
+https://github.com/Omar-Alshaer/FINJAN
+```
+
+Make sure the latest code is pushed to the `main` branch.
+
+### 2. Import The Repository In Vercel
+
+1. Open Vercel Dashboard.
+2. Click **Add New**.
+3. Choose **Project**.
+4. Import `Omar-Alshaer/FINJAN`.
+5. Keep the default framework preset as **Next.js**.
+6. Keep the default build command:
+
+```bash
+npm run build
+```
+
+7. Keep the default install command:
+
+```bash
+npm install
+```
+
+### 3. Add Environment Variables In Vercel
+
+Before clicking deploy, add these variables in **Project Settings -> Environment Variables**:
+
+```bash
+NEXT_PUBLIC_FIREBASE_API_KEY=
+NEXT_PUBLIC_FIREBASE_AUTH_DOMAIN=
+NEXT_PUBLIC_FIREBASE_PROJECT_ID=
+NEXT_PUBLIC_FIREBASE_STORAGE_BUCKET=
+NEXT_PUBLIC_FIREBASE_MESSAGING_SENDER_ID=
+NEXT_PUBLIC_FIREBASE_APP_ID=
+```
+
+Use the same values from your local `.env.local`. Do not upload `.env.local` to GitHub.
+
+### 4. Deploy
+
+Click **Deploy**. After deployment, Vercel will generate a production URL similar to:
+
+```text
+https://finjan.vercel.app
+```
+
+The exact domain may be different depending on the project name and Vercel account.
+
+### 5. Configure Firebase For The Vercel Domain
+
+After Vercel gives you the deployed domain:
+
+1. Open Firebase Console.
+2. Go to **Authentication**.
+3. Open **Settings**.
+4. Open **Authorized domains**.
+5. Add your Vercel domain, for example:
+
+```text
+finjan.vercel.app
+```
+
+This is required for Firebase Authentication and Google sign-in to work in production.
+
+### 6. Deploy Firestore Rules
+
+Use the included `firestore.rules` file as the production security rules. You can paste it into Firebase Console or deploy it through Firebase CLI.
+
+### 7. Seed Production Demo Data
+
+After deployment:
+
+1. Open the deployed site.
+2. Register or login.
+3. Assign your user `role = "admin"` manually in Firestore.
+4. Open `/admin`.
+5. Run the seed action if needed.
+
+### Vercel Deployment Checklist
+
+- `npm run typecheck` passes.
+- `npm run build` passes.
+- All Firebase env vars are added in Vercel.
+- Vercel production domain is added to Firebase Authorized Domains.
+- Firestore rules are deployed.
+- Admin role is assigned manually in Firestore.
+- Google sign-in is tested on the Vercel domain.
+
+---
+
 ## Seed Data
 
 Go to `/admin` and click **Run Seed Action**.

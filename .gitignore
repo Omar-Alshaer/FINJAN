@@ -1,0 +1,12 @@
+.env.local
+.env*.local
+.vscode/
+.next/
+node_modules/
+dist/
+out/
+*.log
+*.zip
+docs/README.md
+public/logo/.comments/
+tsconfig.tsbuildinfo

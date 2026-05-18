@@ -16,6 +16,10 @@
   <img alt="Tailwind CSS" src="https://img.shields.io/badge/Tailwind-CSS-7A8C74?style=for-the-badge&logo=tailwindcss&logoColor=white" />
 </p>
 
+<p align="center">
+  <img src="./docs/screenshots/home.png" alt="Finjan home page screenshot" width="900" />
+</p>
+
 ---
 
 ## Project Overview
@@ -57,19 +61,59 @@ The UI direction is dark espresso, copper, cream, and muted green: a premium cof
   </tr>
 </table>
 
+## Application Preview
+
+All preview images below are real screenshots captured from the implemented Finjan application and stored in `docs/screenshots`.
+
+<p align="center">
+  <img src="./docs/screenshots/contact-sheet.png" alt="Finjan screenshots contact sheet" width="900" />
+</p>
+
+<table>
+  <tr>
+    <td width="50%">
+      <img src="./docs/screenshots/products.png" alt="Finjan products page screenshot" />
+    </td>
+    <td width="50%">
+      <img src="./docs/screenshots/product-details.png" alt="Finjan product details screenshot" />
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><strong>Product Catalog</strong></td>
+    <td align="center"><strong>Product Details</strong></td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <img src="./docs/screenshots/blend-builder.png" alt="Finjan blend builder screenshot" />
+    </td>
+    <td width="50%">
+      <img src="./docs/screenshots/brew-calculator.png" alt="Finjan brew calculator screenshot" />
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><strong>Custom Blend Builder</strong></td>
+    <td align="center"><strong>Brew Calculator</strong></td>
+  </tr>
+</table>
+
 ## Visual Direction
 
 <table>
   <tr>
     <td>
-      <img src="https://images.unsplash.com/photo-1442512595331-e89e73853f31?auto=format&fit=crop&w=900&q=80" alt="Premium coffee beans mood" />
+      <img src="./docs/screenshots/home.png" alt="Finjan premium home page visual direction" />
     </td>
     <td>
-      <img src="https://images.unsplash.com/photo-1511537190424-bbbab87ac5eb?auto=format&fit=crop&w=900&q=80" alt="Dark Arabic coffee mood" />
+      <img src="./docs/screenshots/cart.png" alt="Finjan dark premium cart visual direction" />
     </td>
     <td>
-      <img src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?auto=format&fit=crop&w=900&q=80" alt="Brewing tools mood" />
+      <img src="./docs/screenshots/home-mobile.png" alt="Finjan responsive mobile visual direction" />
     </td>
+  </tr>
+  <tr>
+    <td align="center"><strong>Dark Espresso Brand</strong></td>
+    <td align="center"><strong>Premium Commerce Flow</strong></td>
+    <td align="center"><strong>Responsive Mobile UI</strong></td>
   </tr>
 </table>
 
@@ -531,6 +575,10 @@ Recommended checks before submission or deployment:
 ## Screenshots
 
 The following screenshots were captured from the running application on `http://localhost:3000`.
+
+<p align="center">
+  <img src="./docs/screenshots/contact-sheet.png" alt="Finjan screenshots contact sheet" width="900" />
+</p>
 
 <table>
   <tr>

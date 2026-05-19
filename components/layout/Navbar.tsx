@@ -25,14 +25,15 @@ export function Navbar() {
     ...(isAdmin ? [["Admin", "/admin", ShieldCheck] as [string, string, LucideIcon]] : [])
   ];
   return (
-    <header className="sticky top-0 z-50 border-b border-finjan-copper/25 bg-finjan-ink/92 shadow-coffee backdrop-blur-xl">
+    <header className="sticky top-0 z-50 border-b border-finjan-copper/30 bg-[linear-gradient(90deg,rgba(13,9,6,.96),rgba(42,18,8,.94),rgba(13,9,6,.96))] shadow-coffee backdrop-blur-xl">
       <nav className="mx-auto flex max-w-7xl items-center justify-between px-4 py-2 sm:px-6 lg:px-8">
-        <Link href="/" className="flex items-center" aria-label="Finjan home">
+        <Link href="/" className="flex items-center gap-3" aria-label="Finjan home">
           <Logo variant="full" size="md" priority className="sm:h-16 sm:w-[190px]" />
+          <span className="finjan-arabic-mark hidden text-2xl sm:inline" dir="rtl">فنجان</span>
         </Link>
         <div className="hidden items-center gap-1 lg:flex">
           {links.map(([label, href, Icon]) => (
-            <Link key={href as string} href={href as string} className="group flex min-w-[78px] flex-col items-center gap-1 rounded-md px-2 py-1.5 text-[11px] text-finjan-beige/72 transition hover:bg-finjan-cream/8 hover:text-finjan-copper">
+            <Link key={href as string} href={href as string} className="group flex min-w-[78px] flex-col items-center gap-1 rounded-md border border-transparent px-2 py-1.5 text-[11px] text-finjan-beige/72 transition hover:border-finjan-copper/25 hover:bg-finjan-cream/8 hover:text-finjan-copper">
               <Icon className="h-4 w-4 transition group-hover:-translate-y-0.5" />
               <span>{label as string}</span>
             </Link>
@@ -51,7 +52,7 @@ export function Navbar() {
         </button>
       </nav>
       {open ? (
-        <div className="border-t border-finjan-copper/20 px-4 pb-4 lg:hidden">
+        <div className="border-t border-finjan-copper/20 bg-finjan-mahogany/95 px-4 pb-4 lg:hidden">
           {links.map(([label, href, Icon]) => <Link key={href as string} className="flex items-center gap-2 rounded-md px-3 py-3 text-finjan-cream/80" href={href as string} onClick={() => setOpen(false)}><Icon className="h-4 w-4 text-finjan-copper" />{label as string}</Link>)}
           <div className="mt-3 flex items-center gap-3 rounded-md border border-finjan-copper/20 bg-finjan-cream/5 px-3 py-2">
             <Logo variant="full" size="md" />

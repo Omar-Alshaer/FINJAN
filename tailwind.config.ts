@@ -11,6 +11,10 @@ const config: Config = {
     extend: {
       colors: {
         finjan: {
+          ivory: "#F1E5D8",
+          parchment: "#E7D2BA",
+          mahogany: "#2A1208",
+          bronze: "#AA6B2D",
           dark: "#4B3621",
           coffee: "#6F4E37",
           cream: "#F5F0E1",
@@ -31,6 +35,7 @@ const config: Config = {
       },
       fontFamily: {
         display: ["var(--font-playfair)", "Georgia", "serif"],
+        arabic: ["var(--font-cairo)", "Tahoma", "sans-serif"],
         sans: ["var(--font-inter)", "Arial", "sans-serif"]
       },
       backgroundImage: {

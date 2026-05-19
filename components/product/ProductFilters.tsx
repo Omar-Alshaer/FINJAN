@@ -16,10 +16,11 @@ export type Filters = {
 
 export function ProductFilters({ filters, setFilters }: { filters: Filters; setFilters: (filters: Filters) => void }) {
   const update = (key: keyof Filters, value: string | number) => setFilters({ ...filters, [key]: value });
-  const selectClass = "focus-ring rounded-md border border-finjan-copper/30 bg-finjan-ink/80 px-3 py-3 text-sm text-finjan-cream";
+  const selectClass = "focus-ring rounded-md border border-finjan-copper/35 bg-finjan-ink/80 px-3 py-3 text-sm font-medium text-finjan-cream";
   return (
-    <aside className="luxury-card rounded-lg p-4 lg:sticky lg:top-24">
-      <h3 className="mb-4 font-display text-xl text-finjan-cream">Refine your ritual</h3>
+    <aside className="luxury-card rounded-xl p-5 lg:sticky lg:top-24">
+      <p className="arabic-signature mb-1 text-xl text-finjan-copper" dir="rtl">فنجان</p>
+      <h3 className="mb-4 font-display text-2xl text-finjan-cream">Refine your ritual</h3>
       <div className="relative">
         <Search className="absolute left-3 top-3.5 h-4 w-4 text-finjan-copper" />
         <input value={filters.q} onChange={(event) => update("q", event.target.value)} placeholder="Search beans or tools" className="focus-ring w-full rounded-md border border-finjan-copper/25 bg-finjan-ink/80 py-3 pl-10 pr-3 text-sm text-finjan-cream placeholder:text-finjan-cream/38" />
